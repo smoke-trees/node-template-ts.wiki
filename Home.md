@@ -20,8 +20,3 @@ focus on core part of development.
 1. [Validations](Validations)
 1. [Read Many Capabilites](ReadMany)
 
-## Usage Guide
-
-
-Visit the usage guide to learn on how to use this framework.
-

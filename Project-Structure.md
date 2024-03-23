@@ -16,7 +16,7 @@ The project consists of the following files and directories:
 
 The app directory contains the files related to your application. We don't
 recommend a particular structure of how the code needs to be organized inside
-this. We prefer to structure the code based on the features, entities and
+this. We prefer structuring the code, based on the features, entities and
 modules. This way it is easier to find the files.
 
 ## Migrations directory
@@ -59,7 +59,6 @@ configure the project. The settings are loaded from the environment variables.
 It contains a class extending the Settings class from the
 @smoke-trees/postgres-backend package.
 
-Read more about settigns here.
 
 ## database.ts
 
@@ -70,7 +69,7 @@ the settings from the settings.ts file.
 You also register the entities and migrations in the database
 connection in this file.
 
-Read more about database here.
+Read more about database [here](Database-Migration).
 
 
 ## log.ts
@@ -84,10 +83,10 @@ your own custom logger. We have used winston for logging.
 
 The index.ts file is the main file of the project. This file is used to start
 the server. We initilize the Application, DAO, Services and Controller in this
-file. Sometime this files will get large in this case you can split the
+file. Sometime this files will get large, in this case you can split the
 initialization of the components into separate files.
 
 The server is started using the run() funtion of the Applicaiton class. Read
-more about Application class here.
+more about Application class [ here ](Application).
 
 
