@@ -5,7 +5,6 @@
 1. Service
 1. Controlers and ServiceController
 1. Application
-1. Settings
 1. Documentation
 1. Validations
 1. Read Many Capabilites
