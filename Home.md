@@ -9,18 +9,16 @@ focus on core part of development.
 
 ## Contents
 
-1. Project Structure
-1. Entities
-1. DAO
-1. Service
-1. Application
-1. Settings
-1. Controller
-1. ServiceController
-1. Documentation
-1. Validations
-1. Read Many Capabilites
-1. Read Many Customizations ( Keeping Capabilites )
+1. [Project Structure](Project-Structure.md)
+1. [Database and Migrations](Database-Migration.md)
+1. [Entities](Entities.md)
+1. [DAO](DAO.md)
+1. [Service](Service.md)
+1. [Controlers and ServiceController](Controllers.md)
+1. [Application](Application.md)
+1. [Documentation](Documentation.md)
+1. [Validations](Validations.md)
+1. [Read Many Capabilites](ReadMany.md)
 
 ## Usage Guide
 
