@@ -26,7 +26,7 @@ The `Dao` class has methods to perform CRUD operations on the entity namely:
 and the update object.
 1. `delete`: To delete entries from the database. It takes a primary key or a filter object.
 1. `readMany`: To read multiple entries from the database. Read many comes
-with a lot of customization options. Read more about it [here](ReadMany.md).
+with a lot of customization options. Read more about it [here](ReadMany).
 
 
 We suggest you perform all the database operations in the dao layer. The service

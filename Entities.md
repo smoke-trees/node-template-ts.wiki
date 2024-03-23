@@ -44,7 +44,7 @@ easier when you are using a database that is case insensitive like postgres.
 
 The `@Documentation.addSchema` and `@Documentation.addField` decorators are used
 to generate the swagger documentation for the entity. Read more about documentation
-here.
+[here](Documenation).
 
 > As a naming scheme in smoketrees we use Entity class name to name the file.
 So the above example will be in a file named `Address.entity.ts`.
