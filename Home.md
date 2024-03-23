@@ -9,7 +9,7 @@ focus on core part of development.
 
 ## Contents
 
-1. [Project Structure](Project-Structure.md)
+1. [Project Structure](Project-Structure)
 1. [Database and Migrations](Database-Migration.md)
 1. [Entities](Entities.md)
 1. [DAO](DAO.md)
